@@ -1,0 +1,46 @@
+[1mdiff --git a/contato.php b/contato.php[m
+[1mindex 9ee016a..0c63534 100644[m
+[1m--- a/contato.php[m
+[1m+++ b/contato.php[m
+[36m@@ -106,8 +106,8 @@[m [mif ($_SERVER['REQUEST_METHOD'] === 'POST') {[m
+ [m
+     if (!$errors) {[m
+         $autoloadPath = __DIR__ . '/vendor/autoload.php';[m
+[31m-        $mailConfigPath = __DIR__ . '/config/mail.local.php';[m
+[31m-        $databaseConfigPath = __DIR__ . '/config/database.local.php';[m
+[32m+[m[32m        $mailConfigPath = __DIR__ . '/../khonos-private-files/mail.local.php';[m
+[32m+[m[32m        $databaseConfigPath = __DIR__ . '/../khonos-private-files/database.local.php';[m
+         $mailConfig = null;[m
+         $mailIsConfigured = is_file($autoloadPath) && is_file($mailConfigPath);[m
+ [m
+[1mdiff --git a/index.php b/index.php[m
+[1mindex d3c2c63..3778a94 100644[m
+[1m--- a/index.php[m
+[1m+++ b/index.php[m
+[36m@@ -83,7 +83,7 @@[m
+             <p>Fale com a Aratã e encontre peças que se conectam com o seu dia a dia.</p>[m
+             <div class="home-contact__actions">[m
+                 <a class="button button-primary" href="contato.php">Enviar mensagem</a>[m
+[31m-                <a class="button button-secondary" href="https://wa.me/message/5CULJK6YITB4O1">Falar pelo WhatsApp</a>[m
+[32m+[m[32m                <a class="button button-secondary" href="https://wa.me/+5511924934615">Falar pelo WhatsApp</a>[m[41m[m
+             </div>[m
+         </section>[m
+     </main>[m
+[1mdiff --git a/products.php b/products.php[m
+[1mindex c1ad3f3..6fdfe09 100644[m
+[1m--- a/products.php[m
+[1m+++ b/products.php[m
+[36m@@ -24,8 +24,13 @@[m [m$purchaseOptions = [[m
+     ],[m
+     'feminino' => [[m
+         '1 camiseta' => [[m
+[32m+[m[32m<<<<<<< HEAD[m[41m[m
+             'url' => 'https://www.mercadolivre.com.br/camiseta-careca-feminina-arata-malha-mid-fio-40/up/MLBU5231967093',[m
+             'price' => 7790,[m
+[32m+[m[32m=======[m[41m[m
+[32m+[m[32m            'url' => 'https://www.mercadolivre.com.br/camiseta-careca-baby-look-arata-malha-mid-fio-40/up/MLBU5681985353',[m[41m[m
+[32m+[m[32m            'price' => 10990,[m[41m[m
+[32m+[m[32m>>>>>>> 6f36386 (??)[m[41m[m
+             'quantity' => 1,[m
+         ],[m
+         'Kit com 2 camisetas' => [[m
