@@ -1,3 +1,6 @@
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3445174662331443&amp;ev=PageView&amp;noscript=1"
+alt="" /></noscript>
 <header>
     <div id="kh-b-line">
         <h1>
