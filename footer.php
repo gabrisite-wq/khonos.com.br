@@ -14,6 +14,9 @@
 <a style="color: #25d366;" href="https://wa.me/message/5CULJK6YITB4O1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Aratã (abre em nova aba)"
   ><i class="fab fa-whatsapp fa-lg" aria-hidden="true"></i
 ></a>
+<a style="color: #d7aa58;" href="https://www.google.com/maps?cid=6453989757746772572" target="_blank" rel="noopener noreferrer" aria-label="Localização da Khonos no Google Maps (abre em nova aba)"
+  ><i class="fas fa-map-marker-alt fa-lg" aria-hidden="true"></i
+></a>
 </div> 
 
 

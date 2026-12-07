@@ -12,6 +12,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
     <link rel="manifest" href="/site.webmanifest?v=5">
     <meta name="theme-color" content="#46342c">
+    <?php include 'meta-pixel-head.php'; ?>
     
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -19,7 +20,7 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
-    <link rel="stylesheet" href="style.css?v=6.5">
+    <link rel="stylesheet" href="style.css?v=6.6">
 </head>
 <body>
     <?php include "header.php"; ?>
@@ -86,20 +87,6 @@
                 <a class="button button-primary" href="contato.php">Enviar mensagem</a>
                 <a class="button button-secondary" href="https://wa.me/message/5CULJK6YITB4O1">Falar pelo WhatsApp</a>
             </div>
-        </section>
-
-        <section class="home-location" aria-labelledby="location-title">
-            <div class="home-location__content">
-                <span class="eyebrow">Onde estamos</span>
-                <h2 id="location-title">Encontre a Khonos</h2>
-                <p>Consulte nossa localização e os horários atualizados no Google Maps. Planeje sua rota antes de sair.</p>
-                <a class="button button-primary" href="https://www.google.com/maps?cid=6453989757746772572" target="_blank" rel="noopener noreferrer">Ver localização e traçar rota <span class="visually-hidden">(abre em nova aba)</span></a>
-            </div>
-            <iframe class="home-location__map"
-                src="https://maps.google.com/maps?cid=6453989757746772572&amp;hl=pt-BR&amp;output=embed"
-                title="Localização da Khonos confecções Ltda no Google Maps"
-                width="600" height="400" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </section>
 
     </main>
